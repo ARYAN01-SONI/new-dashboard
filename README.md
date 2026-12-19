@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="assets/header.svg" alt="Aryan Soni" width="100%" />
-
 <p>
   <a href="https://github.com/ARYAN01-SONI?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-3-6ea8ff?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/ARYAN01-SONI?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/ARYAN01-SONI?style=for-the-badge&color=b49cff&logo=github&logoColor=white" /></a>
